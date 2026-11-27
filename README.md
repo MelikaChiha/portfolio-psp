@@ -1,39 +1,82 @@
-# Melika Chiha - Game Dev Portfolio (PSP edition)
+# 🎀 Melika Chiha~Game Dev Portfolio ✮⋆˙ (PSP Edition)
 
-An interactive portfolio built as a pink Sony PSP. Open the page, press power on, and browse
-Who Am I, Game, VR, AR, Labib.exe, Music and Contact from the console menu.
+୨୧ Welcome to my little corner of the gaming world! 
 
-## Projects
-- **Straight From The Underground**: card strategy game prototype (Unreal Engine)
-- **VR Car Training Simulator**: VR Smart Station for Embedded World 2026 (Unity, Meta Quest 3)
-- **AR Automotive App**: AR training app for the SEBN TN factory (Unity, Vuforia, iPad)
-- **Labib.exe**: horror game in pre-production (Unreal Engine), made with a friend
+An interactive portfolio designed as a **pink Sony PSP** 💗 Open the page, power on the console, and explore my world through the PSP menu!
 
-## Controls
-- D-pad or arrow keys: move / scroll  |  X or Enter: select  |  O or Esc: back
-- Left / Right: jump between sections  |  VOL + / VOL -: volume
-- Works with mouse and touch too. Best on a desktop or a phone held sideways.
+Browse through **Who Am I, Game, VR, AR, Labib.exe, Music and Contact** — all from one tiny virtual console. 🎮
 
-## Folder contents
+---
+
+## 🎮 Featured Projects
+
+- **Straight From The Underground** 🃏 — A card strategy game prototype made with Unreal Engine.
+- **VR Car Training Simulator** 🚗 — A VR Smart Station showcased at Embedded World 2026 (Unity, Meta Quest 3).
+- **AR Automotive App** 📱 — An AR training application for the SEBN TN factory (Unity, Vuforia, iPad).
+- **Labib.exe** 👁️ — A horror game currently in pre-production, developed with a friend using Unreal Engine.
+
+---
+
+## 🕹️ How to Play / Controls
+
+Navigate the portfolio just like a real PSP!
+
+- **D-pad / Arrow Keys** ⬆️ — Move and scroll
+- **X / Enter** ✖️ — Select
+- **O / Esc** ⭕ — Go back
+- **Left / Right** ↔️ — Jump between sections
+- **VOL + / VOL -** 🔊 — Adjust volume
+- **Mouse & Touch** 🖱️ — Also supported!
+
+♡ Best experienced on a desktop or with your phone held sideways!
+
+---
+
+## 📁 Folder Structure
+
+```text
+📦 portfolio-psp
+ ┣ 📄 index.html          → The whole website (text, images & code)
+ ┣ 📂 assets
+ ┃ ┣ 🎬 game-demo.mp4     → Straight From The Underground gameplay
+ ┃ ┣ 🎬 vr-demo.mp4       → VR demo
+ ┃ ┣ 🎬 ar-demo.mp4       → AR demo
+ ┃ ┗ 🖼️ psp-body.webp     → PSP console image
+ ┗ 📄 .nojekyll           → Helps GitHub Pages serve files correctly
 ```
-index.html      the whole site (text, images and code)
-assets/
-  game-demo.mp4 Straight From The Underground gameplay
-  vr-demo.mp4   VR demo
-  ar-demo.mp4   AR demo
-  psp-body.webp the PSP console image
-.nojekyll       tells GitHub Pages to serve the files as they are
-```
 
-## Editing the content
-Open `index.html` and search for these names near the top of the script:
-`const ME=` (name and email), `const SFTU` (game), `const VR`, `const ART` (AR), `const LAB` (Labib.exe),
-`const TRACKS` (music list), `const VIDEOS` (video files).
+---
 
-## Notes
-- Music: the player lists the songs that inspire the work, with a short note on each, and opens the
-  Spotify playlist. The song audio is not included in this repository because the recordings belong to
-  their artists. The PSP boot sound is a short chime generated in the browser.
-- The page needs an internet connection for the Google Fonts it uses.
-- Contact: the email button opens a Gmail compose tab and the WhatsApp button opens a chat.
-"# portfolio-psp" 
+## ✏️ Want to Customize Something?
+
+Open `index.html` and look for these constants near the top of the script:
+
+- `const ME=` 💌 — Name and email
+- `const SFTU` 🃏 — Game information
+- `const VR` 🚗 — VR project information
+- `const ART` 📱 — AR project information
+- `const LAB` 👁️ — Labib.exe information
+- `const TRACKS` 🎵 — Music playlist
+- `const VIDEOS` 🎬 — Video files
+
+Feel free to tweak the content and make it your own!
+
+---
+
+## 🎧 A Few Notes
+
+- **Music** 🎵 — The player features songs that inspire my work, along with little notes about each track and a link to my Spotify playlist. Song recordings are not included in this repository because they belong to their respective artists. The PSP boot sound is a short chime generated directly in the browser.
+- **Google Fonts** 🌐 — An internet connection is needed to load the fonts.
+- **Contact** 💌 — The email button opens a Gmail compose tab, while the WhatsApp button opens a chat.
+
+---
+
+<p align="center">
+  ♡ Thanks for stopping by! ♡
+  <br>
+  Made with love, games & a little bit of pink magic. 🎀
+  <br>
+  <b>— Melika Chiha ✮</b>
+</p>
+
+# 🎮 #portfolio-psp
