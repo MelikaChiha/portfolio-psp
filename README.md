@@ -47,22 +47,6 @@ Navigate the portfolio just like a real PSP!
 
 ---
 
-## ✏️ Want to Customize Something?
-
-Open `index.html` and look for these constants near the top of the script:
-
-- `const ME=` 💌 — Name and email
-- `const SFTU` 🃏 — Game information
-- `const VR` 🚗 — VR project information
-- `const ART` 📱 — AR project information
-- `const LAB` 👁️ — Labib.exe information
-- `const TRACKS` 🎵 — Music playlist
-- `const VIDEOS` 🎬 — Video files
-
-Feel free to tweak the content and make it your own!
-
----
-
 ## 🎧 A Few Notes
 
 - **Music** 🎵 — The player features songs that inspire my work, along with little notes about each track and a link to my Spotify playlist. Song recordings are not included in this repository because they belong to their respective artists. The PSP boot sound is a short chime generated directly in the browser.
