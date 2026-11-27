@@ -14,24 +14,6 @@ Who Am I, Game, VR, AR, Labib.exe, Music and Contact from the console menu.
 - Left / Right: jump between sections  |  VOL + / VOL -: volume
 - Works with mouse and touch too. Best on a desktop or a phone held sideways.
 
-## Publish it on GitHub Pages
-1. Create a new **public** repository on GitHub (GitHub Pages needs a public repo on a free account).
-2. Upload everything in this folder to the repository root: `index.html`, `.nojekyll`,
-   `README.md` and the whole `assets` folder (drag and drop works on github.com).
-3. Open **Settings > Pages**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then **Save**.
-4. After about a minute your site is live at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
-   Send that link to your teacher.
-
-Using git instead:
-```
-git init
-git add .
-git commit -m "Portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/REPOSITORY-NAME.git
-git push -u origin main
-```
-
 ## Folder contents
 ```
 index.html      the whole site (text, images and code)
